@@ -1,0 +1,31 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": ["axe"],
+  "requires_blueprint": false,
+  "category": "misc",
+  "group": "",
+  "hammering": 6,
+  "has_quality": true,
+  "need_quenching": true,
+  "has_polishing": false,
+  "needs_minigame": false,
+  "quality_difficulty": "none",
+  "show_notification": true,
+  "pattern": [
+    "a",
+    "b",
+    "b"
+  ],
+  "key": {
+    "a": {
+      "item": "born_in_chaos_v1:dark_metal_block"
+    },
+    "b": {
+      "item": "born_in_chaos_v1:bone_handle"
+    }
+  },
+  "result": {
+    "item": "born_in_chaos_v1:skullbreaker_hammer",
+    "count": 1
+  }
+}

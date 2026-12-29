@@ -1,0 +1,31 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": ["chestplate"],
+  "category": "misc",
+  "group": "",
+  "hammering": 7,
+  "has_polishing": false,
+  "has_quality": true,
+  "minimum_quality": "poor",
+  "need_quenching": false,
+  "needs_minigame": false,
+  "quality_difficulty": "none",
+  "requires_blueprint": true,
+  "show_notification": true,
+  "pattern": [
+    "a a",
+    "bbb",
+    "bbb"
+  ],
+  "key": {
+    "a": {
+      "item": "born_in_chaos_v1:dark_metal_ingot"
+    },
+    "b": {
+      "item": "born_in_chaos_v1:monster_skin"
+    }
+  },
+  "result": {
+    "item": "born_in_chaos_v1:nightmare_mantleofthe_night_chestplate"
+  }
+}

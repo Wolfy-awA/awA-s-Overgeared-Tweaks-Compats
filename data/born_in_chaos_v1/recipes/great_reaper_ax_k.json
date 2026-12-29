@@ -1,0 +1,31 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": ["axe"],
+  "requires_blueprint": true,
+  "category": "misc",
+  "group": "",
+  "hammering": 8,
+  "has_quality": true,
+  "need_quenching": true,
+  "has_polishing": true,
+  "needs_minigame": false,
+  "quality_difficulty": "none",
+  "show_notification": true,
+  "pattern": [
+    "aaa",
+    "ab ",
+    " b "
+  ],
+  "key": {
+    "a": {
+      "item": "born_in_chaos_v1:dark_metal_ingot"
+    },
+    "b": {
+      "item": "born_in_chaos_v1:bone_handle"
+    }
+  },
+  "result": {
+    "item": "born_in_chaos_v1:great_reaper_axe",
+    "count": 1
+  }
+}

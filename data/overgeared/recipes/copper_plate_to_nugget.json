@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "overgeared:copper_plate"
+    }
+  ],
+  "result": {
+    "item": "minecraft:copper_nugget",
+    "count": 9
+  }
+}
